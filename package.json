@@ -1,0 +1,11 @@
+{
+  "name": "workbench-demo-ui",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'placeholder dev server'",
+    "test": "echo 'run svelte tests'"
+  },
+  "dependencies": {
+    "svelte": "^5.0.0"
+  }
+}
